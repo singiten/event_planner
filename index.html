@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📅 Event Planner</h1>
+    <button id="darkModeToggle">🌙 Toggle Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- Event Form -->
+    <section id="event-form">
+      <h2>Add / Edit Event</h2>
+      <form id="eventForm">
+        <input type="text" id="eventName" placeholder="Event Name" required>
+        <input type="date" id="eventDate" required>
+        <input type="time" id="eventTime" required>
+        <select id="eventCategory" required>
+          <option value="school">School</option>
+          <option value="church">Church</option>
+          <option value="personal">Personal</option>
+        </select>
+        <button type="submit">Save Event</button>
+      </form>
+    </section>
+
+    <!-- Calendar Grid -->
+    <section id="calendar">
+      <div class="calendar-header">
+        <button id="prevMonth">◀</button>
+        <h2 id="monthYear"></h2>
+        <button id="nextMonth">▶</button>
+      </div>
+      <div class="calendar-grid" id="calendarGrid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
